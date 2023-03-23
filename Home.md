@@ -23,7 +23,7 @@ Welcome to the android-nangbu wiki!
 ## 🤝 Team Rule
 - 그라운드 룰
 - git convention
-- branch 전략
+- [Git Flow, Branch 전략](https://github.com/CAPSTONE-DESIGN-PROJECT-1/android-nangbu/wiki/Git-Flow,-Branch-%EC%84%A4%EB%AA%85)
 
 <br>
 
