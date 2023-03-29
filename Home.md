@@ -2,6 +2,9 @@ Welcome to the android-quiz wiki!
 
 ## 👨‍👩‍👧‍👦 팀 소개
 >정보처리기사 솔루션 앱
+
+<br>
+
 앱 설명
 
 <br>
