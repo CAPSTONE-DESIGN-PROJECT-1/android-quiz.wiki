@@ -1,7 +1,7 @@
-Welcome to the android-nangbu wiki!
+Welcome to the android-quiz wiki!
 
 ## 👨‍👩‍👧‍👦 팀 소개
->우리 집 냉장고 속 식재료 관리 앱
+>정보처리기사 솔루션 앱
 앱 설명
 
 <br>
