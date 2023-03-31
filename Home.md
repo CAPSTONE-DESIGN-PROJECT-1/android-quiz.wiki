@@ -1,13 +1,18 @@
 Welcome to the android-quiz wiki!
 
 ## 👨‍👩‍👧‍👦 팀 소개
->IT 자격증 시험(정보처리기사)를 모바일로 학습하고 결과를 분석하여 시험 합격에 도움을 주는 서비스
+
+
+단국대학교 캡스톤 디자인 수업에서 진행하는 팀 프로젝트입니다. <br><br>
+이 수업은 수요일마다 있기 때문에 수요일마다 프로그래밍하는 팀이라는 의미와,<br> 각자 서로 다른 배경을 갖고 있는 사람들끼리 모여서 잘 융화되어 좋은 결과물을 내자는 의미로 수프팀이라고 팀명을 짓게 되었습니다.<br> IT 자격증 시험(정보처리기사)을 준비하는 학생에게 모바일 환경에서 학습하고 결과를 분석하여 시험 합격에 도움이 될 수 있는 어플리케이션을 만드려고 합니다~!
 
 <br>
 
 |최다안|임현규|정재호|이 헌|윤여준|
 |:-:|:-:|:-:|:-:|:-:|
+|BackEnd|FrontEnd|FrontEnd|BackEnd|FrontEnd|
 |[@DaanChoi](https://github.com/DaanChoi)|[@snago9](https://github.com/snago9)|[@jaetaekgood](https://github.com/jaetaekgood)|[@LHeon0310](https://github.com/LHeon0310)|[@YoonYeoJun0130](https://github.com/YoonYeoJun0130)|
+
 
 <br>
 
