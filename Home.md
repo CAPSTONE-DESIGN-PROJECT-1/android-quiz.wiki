@@ -26,10 +26,10 @@ Welcome to the android-quiz wiki!
 
 <br>
 
-## 📅 스프린트 회의록
+## 📅 위클리 스크럼
 | 1주차 | 2주차 | 3주차 | 4주차 | 5주차 | 6주차 | 7주차 |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|:page_facing_up: [스프린트](#)|:page_facing_up: [스프린트](#)|:page_facing_up: [스프린트](#)|:page_facing_up: [스프린트](#)|:page_facing_up: [스프린트](#)|:page_facing_up: [스프린트](#)|:page_facing_up: [스프린트](#)|
+|:page_facing_up: [0329](#)|:page_facing_up: [0405](#)|:page_facing_up: [0412](#)|:page_facing_up: [0426](#)|:page_facing_up: [05~](#)|:page_facing_up: [05~](#)|:page_facing_up: [05~](#)|
 
 <br>
 <!--
