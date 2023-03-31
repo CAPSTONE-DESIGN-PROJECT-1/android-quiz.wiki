@@ -49,6 +49,6 @@ Welcome to the android-quiz wiki!
 
 
 ## 📎 템플릿 모음
-- [스프린트 회의록 템플릿](https://github.com/CAPSTONE-DESIGN-PROJECT-1/android-quiz/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D-%ED%85%9C%ED%94%8C%EB%A6%BF)
+- [위클리 스크럼 템플릿](https://github.com/CAPSTONE-DESIGN-PROJECT-1/android-quiz/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 <br>
