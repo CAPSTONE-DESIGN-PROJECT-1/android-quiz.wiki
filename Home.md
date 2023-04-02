@@ -19,7 +19,7 @@ IT 자격증 시험(정보처리기사)을 준비하는 학생에게 모바일 �
 
 ## 📚 기획 및 디자인
 
-- [기획서](###)
+- [기획서](https://docs.google.com/document/d/1qxs91mA18M1cRlrovPeUy9SfoZTBpbNu5IueOlCdZOU/edit?usp=sharing)
 - [figma](###)
 - [백로그](###)
 - [erd](###)
