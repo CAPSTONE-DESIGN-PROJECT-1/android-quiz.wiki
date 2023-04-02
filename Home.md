@@ -21,7 +21,7 @@ IT 자격증 시험(정보처리기사)을 준비하는 학생에게 모바일 �
 
 - [기획서](https://docs.google.com/document/d/1qxs91mA18M1cRlrovPeUy9SfoZTBpbNu5IueOlCdZOU/edit?usp=sharing)
 - [figma](###)
-- [백로그](###)
+- [백로그](https://docs.google.com/spreadsheets/d/1a7eGRtfVt3GFC8bngfUbwcR6yYxGr1xbmDaCisPrGf8/edit?usp=sharing)
 - [erd](###)
 
 <br>
