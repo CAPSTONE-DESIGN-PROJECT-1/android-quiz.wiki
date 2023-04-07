@@ -62,6 +62,7 @@ IT 자격증 시험(정보처리기사)을 준비하는 학생에게 모바일 �
 <br>
 
 ## 📎 템플릿 모음
-- [위클리 스크럼 템플릿](https://github.com/CAPSTONE-DESIGN-PROJECT-1/android-quiz/wiki/%EC%9C%84%ED%81%B4%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%85%9C%ED%94%8C%EB%A6%BF)
+- [스프린트 회의록 템플릿](https://github.com/CAPSTONE-DESIGN-PROJECT-1/android-quiz/wiki/%EC%9C%84%ED%81%B4%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%85%9C%ED%94%8C%EB%A6%BF)
+- [데일리 스크럼 템플릿](https://github.com/CAPSTONE-DESIGN-PROJECT-1/android-quiz/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 <br>
