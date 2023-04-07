@@ -42,7 +42,7 @@ IT 자격증 시험(정보처리기사)을 준비하는 학생에게 모바일 �
 ## 📅 데일리 스크럼 & 스프린트 회의록
 |     | Mon | Tue | Wed | Thu | Fri |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|1주차|:pencil2:스크럼|:pencil2:스크럼|:page_facing_up:스프린트|:pencil2:스크럼|:pencil2:스크럼|
+|1주차|:pencil2:스크럼|:pencil2:스크럼|:page_facing_up:스프린트|:pencil2:스크럼|[:pencil2:스크럼](https://github.com/CAPSTONE-DESIGN-PROJECT-1/android-quiz/wiki/2023.04.07)|
 |2주차|:pencil2:스크럼|:pencil2:스크럼|:page_facing_up:스프린트|:pencil2:스크럼|:pencil2:스크럼|
 |3주차|:pencil2:스크럼|:pencil2:스크럼|:page_facing_up:스프린트|:pencil2:스크럼|:pencil2:스크럼|
 |4주차|:pencil2:스크럼|:pencil2:스크럼|:page_facing_up:스프린트|:pencil2:스크럼|:pencil2:스크럼|
