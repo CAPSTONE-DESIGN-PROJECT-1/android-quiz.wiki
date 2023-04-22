@@ -37,7 +37,7 @@ IT 자격증 시험(정보처리기사)을 준비하는 학생에게 모바일 �
 | 1주차 | 2주차 | 3주차 | 4주차 | 5주차 | 6주차 | 7주차 |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |:page_facing_up: [0329](#)|:page_facing_up: [0405](#)|:page_facing_up: [0412](#)|:page_facing_up: [0426](#)|:page_facing_up: [05~](#)|:page_facing_up: [05~](#)|:page_facing_up: [05~](#)|
--->
+
 
 ## 📅 데일리 스크럼 & 스프린트 회의록
 |     | Mon | Tue | Wed | Thu | Fri |
@@ -49,7 +49,7 @@ IT 자격증 시험(정보처리기사)을 준비하는 학생에게 모바일 �
 |5주차|:pencil2:스크럼|:pencil2:스크럼|:page_facing_up:스프린트|:pencil2:스크럼|:pencil2:스크럼|
 |6주차|:pencil2:스크럼|:pencil2:스크럼|:page_facing_up:스프린트|:pencil2:스크럼|:pencil2:스크럼|
 
-<!--
+
 마크다운 문법 https://tttsss77.tistory.com/148
 마크다운 이모지 https://inpa.tistory.com/entry/MarkDown-%F0%9F%93%9A-Emoji-%EC%9D%B4%EB%AA%A8%ED%8B%B0%EC%BD%98-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0
 -->
