@@ -59,7 +59,7 @@ IT 자격증 시험(정보처리기사)을 준비하는 학생에게 모바일 �
 <br>
 
 ## ✨ Members Only
-- [Notion](#)
+- [Notion](https://www.notion.so/978009c12e7e41c9afca4c3d3ce4ee84)
 
 <br>
 
