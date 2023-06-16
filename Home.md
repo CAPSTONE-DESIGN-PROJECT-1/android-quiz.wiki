@@ -14,6 +14,11 @@ IT 자격증 시험(정보처리기사)을 준비하는 학생에게 모바일 �
 |BackEnd|FrontEnd|FrontEnd|BackEnd|
 |[@DaanChoi](https://github.com/DaanChoi)|[@snago9](https://github.com/snago9)|[@jaetaekgood](https://github.com/jaetaekgood)|[@LHeon0310](https://github.com/LHeon0310)|
 
+<br>
+
+## :page_facing_up: Specification<br>
+![캡디 Spec](https://github.com/CAPSTONE-DESIGN-PROJECT-1/android-quiz/assets/104367835/bbcabd82-59cd-4afc-9b6d-06d5259de57b)
+<br>
 
 <br>
 
@@ -30,9 +35,6 @@ IT 자격증 시험(정보처리기사)을 준비하는 학생에게 모바일 �
 ## 🤝 Team Rule
 - [Git Flow, Branch 전략](https://github.com/CAPSTONE-DESIGN-PROJECT-1/android-nangbu/wiki/Git-Flow,-Branch-%EC%84%A4%EB%AA%85)
 
-<br>
-
-## :page_facing_up: Specification
 
 <!--
 ## 📅 위클리 스크럼
