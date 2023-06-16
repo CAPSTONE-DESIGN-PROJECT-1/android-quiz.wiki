@@ -23,6 +23,7 @@ IT 자격증 시험(정보처리기사)을 준비하는 학생에게 모바일 �
 - [figma](https://www.figma.com/file/rD5Q52zOdNznMAy31rhNLx/%EC%97%B0%EC%8A%B5%ED%8C%8C%EC%9D%BC?node-id=0-1&t=gNP7wx0hizzsNHzr-0)
 - [백로그](https://docs.google.com/spreadsheets/d/1a7eGRtfVt3GFC8bngfUbwcR6yYxGr1xbmDaCisPrGf8/edit?usp=sharing)
 - [erd](https://www.erdcloud.com/d/4opjZRrm2xGWB8fTP)
+- [API 명세서](https://docs.google.com/spreadsheets/d/1rYAbAqoRr2cNksPed65CMWC7ZhH83osZRsvMcbxwDhA/edit#gid=2079123901)
 
 <br>
 
